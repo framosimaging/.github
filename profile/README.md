@@ -14,9 +14,9 @@
 | Framos V4L2 library & applications - LibSV                       | [framos-jetson-libsv](https://github.com/framosimaging/framos-jetson-libsv.git)         |
 
 **BETA Release**
-| Description                                                      | Repository                                                                              |
-|------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
-| Framos Holoscan drivers - source files for image sensor drivers  | [framos-holoscan-drivers](https://github.com/framosimaging/framos-holoscan-drivers.git) |
+| Description                                                      | Repository                                                                                |
+|------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| Framos jetson SIPL drivers                                       | [framos-jetson-sipl-drivers](https://github.com/framosimaging/framos-jetson-sipl-drivers) |
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 <br>
