@@ -5,7 +5,7 @@
 
 | Supported Embedded Platform/Devkit/SOM+Carrier board   | Description
 |--------------------------------------------------------|-------------------------------------------------------------------|
-| Jetson Thor SOM + CTI Gauntlet carrier board           | Jetson Thor SOM + [CTI Gauntlet carrier board](https://connecttech.com/product/gauntlet-carrier-board-for-nvidia-jetson-thor/)|
+| Jetson Thor SOM + CTI Gauntlet carrier board           | Nvidia Jetson Thor SOM + [CTI Gauntlet carrier board](https://connecttech.com/product/gauntlet-carrier-board-for-nvidia-jetson-thor/)|
 | Jetson AGX Orin Developer Kit                          | Official Nvidia Developer Kit                                     |                                 
 | Jetson Orin Nano Super Developer Kit                   | Official Nvidia Developer Kit(Orin Nano and Orin NX SOM supported)|
 
