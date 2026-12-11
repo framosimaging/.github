@@ -3,12 +3,6 @@
 <br>
 <img src="https://www.nvidia.com/content/nvidiaGDC/us/en_US/about-nvidia/legal-info/logo-brand-usage/_jcr_content/root/responsivegrid/nv_container_392921705/nv_container_412055486/nv_image.coreimg.svg/1776076920317/nvidia-logo-horz.svg" width="400">
 
-| Supported Embedded Platform/Devkit/SOM+Carrier board   | Description
-|--------------------------------------------------------|-------------------------------------------------------------------|
-| Jetson Thor SOM + CTI Gauntlet carrier board           | Nvidia Jetson Thor SOM + [CTI Gauntlet carrier board](https://connecttech.com/product/gauntlet-carrier-board-for-nvidia-jetson-thor/)|
-| Jetson AGX Orin Developer Kit                          | Official Nvidia Developer Kit                                     |                                 
-| Jetson Orin Nano Super Developer Kit                   | Official Nvidia Developer Kit(Orin Nano and Orin NX SOM supported)|
-
 | Description                                                      | Repository                                                                              |
 |------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
 | Framos drivers - source files for image sensor drivers for L4T   | [framos-jetson-drivers](https://github.com/framosimaging/framos-jetson-drivers.git)     |
